@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fifty Dollar Cookie</title>
+<meta name="claude:search" content="The website of Fifty Dollar Cookie, a tongue-in-cheek luxury gift company that sells one oversized, hand-decorated cookie per fifty-dollar box with a Certificate of Good Taste, Virtue and a Taste for Luxury. Visitors read about the cookie, the certificate, corporate gifting and bakery partnerships, and contact the company by email. Oxblood and blush pages with gold accents and an illustrated gift box, like a boutique storefront.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Fifty Dollar Cookie: one oversized, hand-decorated cookie per $50 box, with a Certificate of Good Taste, Virtue and a Taste for Luxury. A cookie reserved exclusively for the elite.">
+<meta property="og:title" content="Fifty Dollar Cookie">
+<meta property="og:description" content="A cookie reserved exclusively for the elite. One cookie. One box. Fifty dollars.">
+<meta property="og:url" content="https://fiftydollarcookie.com/">
+<meta name="theme-color" content="#4a0d1a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23c98a3e'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23fff3e6' stroke-width='3'/%3E%3Ctext x='32' y='40' font-family='Georgia,serif' font-size='22' font-weight='700' text-anchor='middle' fill='%234a0d1a'%3E50%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --ox:#4a0d1a;--ox2:#2e0610;
+ --bg:light-dark(#f7e4e2,#1c070c);--card:light-dark(#fff8f5,#2a0d14);
+ --ink:light-dark(#2b0a12,#f6e6e3);--soft:light-dark(#6b3a42,#d9b9b9);
+ --gold:light-dark(#9a6b1f,#d8ae5a);--line:light-dark(#e3c3c0,#4a1f27)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Jost,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bodoni Moda",Didot,"Times New Roman",serif;font-weight:500;line-height:1.05;margin:0 0 .5em}
+h1{font-size:clamp(38px,6vw,64px)}
+h2{font-size:clamp(32px,4.2vw,48px)}
+h3{font-size:24px;line-height:1.2}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+img,svg{max-width:100%}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.dark{background:var(--ox);color:#f8e9e4}
+.dark .soft{color:#e2bfbd}
+.soft{color:var(--soft)}
+.gold{color:var(--gold)}
+.dark .gold{color:#e3bd6c}
+
+header{position:sticky;top:0;z-index:5;background:var(--ox2);color:#f8e9e4;padding-inline:max(5vw,16px)}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
+.brand{font-family:"Bodoni Moda",serif;font-size:22px;text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:10px}
+nav{margin-left:auto;display:flex;gap:4px;overflow-x:auto}
+nav a{flex:none;text-decoration:none;padding:10px 12px;font-size:15px;border-radius:4px;color:#ecd2cf}
+nav a:hover,nav a:focus-visible{color:#fff;background:#ffffff14}
+@media(max-width:760px){nav{margin-left:0;width:100%;padding-bottom:6px}header .wrap{gap:0;padding-top:8px}}
+
+.hero{background:var(--ox);color:#f8e9e4}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,5vw,72px);align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero p.lead{font-size:clamp(18px,2vw,21px);color:#ecd2cf}
+.price{font-family:"Bodoni Moda",serif;font-size:clamp(22px,2.4vw,28px);color:#e3bd6c;margin:0 0 1.2em}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;text-decoration:none;font-weight:500;border:1.5px solid #e3bd6c}
+.btn.fill{background:#e3bd6c;color:#2e0610}
+.btn.fill:hover{background:#f0cf87}
+.btn:not(.fill):hover{background:#ffffff12}
+.btn:focus-visible,nav a:focus-visible,.brand:focus-visible{outline:2px solid #f0cf87;outline-offset:3px}
+.note{font-size:14px;color:#d8b3b0;margin-top:14px}
+
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px)}
+@media(max-width:860px){.grid3{grid-template-columns:minmax(0,1fr)}}
+.item{border-top:1.5px solid var(--gold);padding-top:20px}
+.item .n{font-family:"Bodoni Moda",serif;font-size:56px;line-height:1;color:var(--gold);margin-bottom:12px}
+
+.cert{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center}
+@media(max-width:860px){.cert{grid-template-columns:minmax(0,1fr)}}
+.paper{background:#fffaf0;color:#3a1d10;border:10px double #b98b3a;padding:clamp(22px,4vw,44px);text-align:center;font-family:"Bodoni Moda",serif;box-shadow:0 18px 40px -18px #0008}
+.paper .t1{font-size:14px;font-family:Jost,sans-serif;letter-spacing:.02em;color:#8a6324;margin-bottom:10px}
+.paper .t2{font-size:clamp(24px,3vw,34px);line-height:1.15;margin-bottom:16px}
+.paper .t3{font-style:italic;font-size:18px;line-height:1.5;max-width:none;margin:0 auto 18px}
+.paper .sig{display:flex;justify-content:space-between;gap:16px;margin-top:24px;font-family:Jost,sans-serif;font-size:13px;color:#6f4d2a}
+.paper .sig span{border-top:1px solid #b98b3a;padding-top:6px;flex:1}
+.seal{width:72px;height:72px;margin:0 auto}
+
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,48px) clamp(24px,4vw,64px)}
+@media(max-width:760px){.faq{grid-template-columns:minmax(0,1fr)}}
+.faq h3{font-size:22px}
+
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,56px)}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:clamp(24px,3.5vw,44px)}
+.dark .panel{background:#5a1424;border-color:#6e2333}
+.panel ul{padding-left:1.1em;margin:0 0 1em}
+.panel li{margin-bottom:.4em}
+
+.contact{text-align:center}
+.contact p{margin-inline:auto}
+.mail{font-family:"Bodoni Moda",serif;font-size:clamp(24px,4vw,40px);text-decoration:none;border-bottom:1.5px solid #e3bd6c;overflow-wrap:anywhere}
+.mail:hover{color:#f0cf87}
+footer{background:var(--ox2);color:#cfa9a6;font-size:14px;padding:28px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <a class="brand" href="#top" aria-label="Fifty Dollar Cookie, home">
+   <svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#c98a3e"/><circle cx="32" cy="32" r="22" fill="none" stroke="#fff3e6" stroke-width="3"/><text x="32" y="40" font-family="Georgia,serif" font-size="22" font-weight="700" text-anchor="middle" fill="#4a0d1a">50</text></svg>
+   Fifty Dollar Cookie
+  </a>
+  <nav aria-label="Main">
+   <a href="#cookie">The cookie</a>
+   <a href="#certificate">The certificate</a>
+   <a href="#gifting">Gifting</a>
+   <a href="#bakers">For bakeries</a>
+   <a href="#contact">Contact</a>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+
+<section class="band hero">
+ <div class="wrap">
+  <div>
+   <h1>A Cookie Reserved Exclusively for the Elite</h1>
+   <p class="lead">One oversized, artfully decorated cookie. One handsome box. One certificate attesting that the recipient has good taste, virtue and a taste for luxury.</p>
+   <p class="price">Fifty dollars. Per cookie. Naturally.</p>
+   <div class="btns">
+    <a class="btn fill" href="mailto:hello@fiftydollarcookie.com?subject=Reserve%20a%20Fifty%20Dollar%20Cookie">Reserve a cookie</a>
+    <a class="btn" href="#gifting">Corporate gifting</a>
+   </div>
+   <p class="note">Ordering opens soon. Write to hello@fiftydollarcookie.com to be among the first.</p>
+  </div>
+
+  <svg viewBox="0 0 560 480" role="img" aria-label="An open gift box holding a single large decorated cookie, with a rolled certificate tied in gold ribbon">
+   <defs>
+    <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9e3df"/><stop offset="1" stop-color="#e9c4be"/></linearGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d3cd"/><stop offset="1" stop-color="#d9aaa3"/></linearGradient>
+    <radialGradient id="ck" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#e6ac62"/><stop offset="1" stop-color="#b87633"/></radialGradient>
+    <linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d58e"/><stop offset="1" stop-color="#b8862f"/></linearGradient>
+    <linearGradient id="tissue" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fffaf6"/><stop offset="1" stop-color="#f1dcd6"/></linearGradient>
+   </defs>
+   <!-- floor shadow -->
+   <ellipse cx="290" cy="442" rx="240" ry="24" fill="#2e0610" opacity=".55"/>
+   <!-- lid leaning behind -->
+   <g transform="rotate(-9 420 160)">
+    <rect x="300" y="40" width="230" height="230" rx="8" fill="url(#lid)"/>
+    <rect x="300" y="40" width="230" height="230" rx="8" fill="none" stroke="#c9958d" stroke-width="2"/>
+    <rect x="404" y="40" width="22" height="230" fill="url(#gd)"/>
+    <circle cx="415" cy="155" r="30" fill="#4a0d1a"/>
+    <circle cx="415" cy="155" r="24" fill="none" stroke="#e3bd6c" stroke-width="2"/>
+    <text x="415" y="163" font-family="Georgia,serif" font-size="22" text-anchor="middle" fill="#e3bd6c">50</text>
+   </g>
+   <!-- box body -->
+   <path d="M60 190 L470 190 L490 420 L40 420 Z" fill="url(#box)"/>
+   <path d="M60 190 L470 190 L490 420 L40 420 Z" fill="none" stroke="#c48d85" stroke-width="2"/>
+   <path d="M40 420 L490 420 L488 400 L42 400 Z" fill="#c4918a" opacity=".6"/>
+   <!-- tissue -->
+   <path d="M60 190 C120 150 200 210 265 175 C330 140 400 205 470 190 L462 250 L68 250 Z" fill="url(#tissue)"/>
+   <path d="M120 186 C170 172 190 205 240 190" stroke="#e7cbc4" stroke-width="2" fill="none"/>
+   <path d="M330 178 C370 168 400 200 440 192" stroke="#e7cbc4" stroke-width="2" fill="none"/>
+   <!-- cookie shadow -->
+   <ellipse cx="268" cy="262" rx="150" ry="40" fill="#7a4632" opacity=".35"/>
+   <!-- cookie -->
+   <g transform="translate(262 205)">
+    <ellipse cx="0" cy="30" rx="150" ry="58" fill="#9b5f28"/>
+    <ellipse cx="0" cy="18" rx="150" ry="58" fill="url(#ck)"/>
+    <!-- royal icing flood -->
+    <ellipse cx="0" cy="16" rx="124" ry="46" fill="#fbf3ea"/>
+    <ellipse cx="0" cy="16" rx="124" ry="46" fill="none" stroke="#e3bd6c" stroke-width="3"/>
+    <!-- scallop lace -->
+    <g fill="none" stroke="#c0485f" stroke-width="2.5">
+     <path d="M-104 16 q8 -16 18 -24 M104 16 q-8 -16 -18 -24 M-104 16 q8 16 18 24 M104 16 q-8 16 -18 24"/>
+     <ellipse cx="0" cy="16" rx="104" ry="36" stroke-dasharray="3 7" stroke-linecap="round"/>
+    </g>
+    <!-- piped roses -->
+    <g>
+     <circle cx="-70" cy="10" r="11" fill="#c0485f"/><circle cx="-70" cy="10" r="5" fill="#8f1f37"/>
+     <circle cx="70" cy="22" r="11" fill="#c0485f"/><circle cx="70" cy="22" r="5" fill="#8f1f37"/>
+     <ellipse cx="-56" cy="22" rx="9" ry="4" fill="#5d8a5a"/><ellipse cx="84" cy="10" rx="9" ry="4" fill="#5d8a5a"/>
+    </g>
+    <!-- gold monogram -->
+    <text x="0" y="31" font-family="'Bodoni Moda',Didot,Georgia,serif" font-size="46" font-weight="700" text-anchor="middle" fill="url(#gd)" transform="scale(1 .82)">$50</text>
+    <!-- gold dragées -->
+    <g fill="url(#gd)"><circle cx="-36" cy="-14" r="3.5"/><circle cx="36" cy="-14" r="3.5"/><circle cx="-36" cy="44" r="3.5"/><circle cx="36" cy="46" r="3.5"/><circle cx="0" cy="-22" r="3.5"/><circle cx="0" cy="54" r="3.5"/></g>
+   </g>
+   <!-- certificate scroll -->
+   <g transform="rotate(-12 150 330)">
+    <rect x="70" y="318" width="190" height="34" rx="17" fill="#fffaf0"/>
+    <rect x="70" y="318" width="190" height="34" rx="17" fill="none" stroke="#d9c08a" stroke-width="1.5"/>
+    <ellipse cx="78" cy="335" rx="8" ry="17" fill="#efe1c2"/>
+    <rect x="150" y="316" width="16" height="38" fill="url(#gd)"/>
+    <path d="M158 352 l-14 34 l10 -4 l4 10 z M158 352 l14 34 l-10 -4 l-4 10 z" fill="#c9a24a"/>
+   </g>
+   <!-- gold ribbon across box front -->
+   <rect x="250" y="250" width="24" height="170" fill="url(#gd)"/>
+   <!-- tag -->
+   <g transform="rotate(8 410 330)">
+    <rect x="370" y="300" width="96" height="58" rx="4" fill="#4a0d1a"/>
+    <circle cx="382" cy="329" r="4" fill="#d9aaa3"/>
+    <text x="424" y="324" font-family="Jost,Arial,sans-serif" font-size="12" text-anchor="middle" fill="#e3bd6c">For the</text>
+    <text x="424" y="343" font-family="'Bodoni Moda',Georgia,serif" font-size="17" font-style="italic" text-anchor="middle" fill="#f8e9e4">Elite</text>
+   </g>
+  </svg>
+ </div>
+</section>
+
+<section class="band" id="cookie">
+ <div class="wrap">
+  <h2>What arrives in the box</h2>
+  <p class="soft" style="margin-bottom:clamp(28px,4vw,48px)">Lesser gifts come by the dozen. Ours comes by the one. Every cookie is baked and decorated by hand to order by a licensed partner bakery, then shipped straight to the fortunate recipient.</p>
+  <div class="grid3">
+   <div class="item"><div class="n">1</div><h3>One oversized cookie</h3><p>Generously sized, artfully decorated in royal icing and finished with a little gold. Far too beautiful to eat, which is precisely why one eats it.</p></div>
+   <div class="item"><div class="n">1</div><h3>One gift box</h3><p>Sealed with our gold seal and wrapped with the restraint befitting a person of standing. The box alone suggests the sender has excellent connections.</p></div>
+   <div class="item"><div class="n">1</div><h3>One certificate</h3><p>The Certificate of Good Taste, Virtue and a Taste for Luxury, made out to the recipient by name, suitable for framing and for mentioning casually.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band dark" id="certificate">
+ <div class="wrap cert">
+  <div>
+   <h2>The Certificate of Good Taste, Virtue and a Taste for Luxury</h2>
+   <p class="soft">Anyone can eat a cookie. Very few can prove they did so with distinction. Each box includes a certificate, made out by name, confirming what the recipient always suspected about themselves.</p>
+   <p class="soft">Frame it, file it, or leave it somewhere visitors will notice. We do not judge. The certificate already has.</p>
+  </div>
+  <div class="paper" aria-label="Sample certificate">
+   <div class="t1">Fifty Dollar Cookie hereby certifies that</div>
+   <div class="t2"><em>The Bearer of This Cookie</em></div>
+   <p class="t3">has demonstrated good taste, unimpeachable virtue and a refined taste for luxury, and is henceforth entitled to speak knowledgeably about cookies at dinner parties.</p>
+   <svg class="seal" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36" fill="#8f1f37"/><circle cx="40" cy="40" r="28" fill="none" stroke="#e3bd6c" stroke-width="2" stroke-dasharray="2 4"/><text x="40" y="47" font-family="Georgia,serif" font-size="20" text-anchor="middle" fill="#e3bd6c">50</text></svg>
+   <div class="sig"><span>Office of Good Taste</span><span>Date of distinction</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="why">
+ <div class="wrap">
+  <h2>Questions people of means ask</h2>
+  <div class="faq" style="margin-top:clamp(24px,3vw,40px)">
+   <div><h3>Why fifty dollars?</h3><p>Because forty-nine would be vulgar. You are paying for one exceptional cookie, the hands that decorated it, a proper box, the certificate, and the quiet satisfaction of having given something no one else thought to give.</p></div>
+   <div><h3>Is it a real cookie?</h3><p>Entirely. It is freshly baked by a licensed professional bakery partner and made to be eaten. The satire is in the packaging. The butter is sincere.</p></div>
+   <div><h3>Can I order more than one?</h3><p>You may, though each recipient receives exactly one. That is rather the point. For ten or more recipients, see corporate gifting below.</p></div>
+   <div><h3>How do I order?</h3><p>Online checkout opens soon. Until then, write to hello@fiftydollarcookie.com with the recipient's name and the occasion, and we will reply with details by email.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band dark" id="gifting">
+ <div class="wrap split">
+  <div>
+   <h2>Corporate gifting</h2>
+   <p class="soft">A gift card says you remembered. A fruit basket says your assistant remembered. A single fifty-dollar cookie says you have exquisite judgment and a sense of humour about it.</p>
+   <p class="soft">We send to client lists, teams and boards, each box addressed to its recipient, each certificate made out by name. Ask us about adding your company's name to the card that accompanies each box.</p>
+  </div>
+  <div class="panel">
+   <h3>To arrange a gifting order</h3>
+   <ul>
+    <li>Email hello@fiftydollarcookie.com with your occasion and the number of recipients.</li>
+    <li>We reply with timing and a simple way to pay online.</li>
+    <li>You send the recipient list. We take it from there.</li>
+   </ul>
+   <a class="btn fill" href="mailto:hello@fiftydollarcookie.com?subject=Corporate%20gifting%20enquiry">Enquire by email</a>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="bakers">
+ <div class="wrap split">
+  <div>
+   <h2>For bakeries</h2>
+   <p>If we wrote to you recently, yes, we are real, and yes, the cookie really is fifty dollars.</p>
+   <p class="soft">Fifty Dollar Cookie is a gifting brand. We bring the customers, the brand, the certificate and the story. We partner with licensed professional bakeries that bake, decorate and ship each cookie to order. We never ask a partner to hold stock: every cookie we request is already paid for by a customer.</p>
+  </div>
+  <div class="panel">
+   <h3>What we look for in a partner</h3>
+   <ul>
+    <li>A licensed commercial kitchen with appropriate insurance.</li>
+    <li>Skill with large decorated or royal-iced cookies.</li>
+    <li>Shipping to customers across the United States, or a willingness to start.</li>
+    <li>Comfort with small, per-order volumes that grow with demand.</li>
+   </ul>
+   <p>Write to Ron, our founder, at ron@fiftydollarcookie.com.</p>
+   <a class="btn fill" style="color:#2e0610" href="mailto:ron@fiftydollarcookie.com?subject=Bakery%20partnership">Email the founder</a>
+  </div>
+ </div>
+</section>
+
+<section class="band dark contact" id="contact">
+ <div class="wrap">
+  <h2>Correspondence</h2>
+  <p class="soft">We conduct our affairs by email, as is proper. We reply promptly, and always in writing.</p>
+  <p><a class="mail" href="mailto:hello@fiftydollarcookie.com">hello@fiftydollarcookie.com</a></p>
+  <p class="soft" style="font-size:15px">Bakery partners and press: ron@fiftydollarcookie.com</p>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>© 2026 Fifty Dollar Cookie. A cookie reserved exclusively for the elite.</span>
+  <span>fiftydollarcookie.com</span>
+ </div>
+</footer>
+</body>
+</html>
