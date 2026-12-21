@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Fifty Dollar Cookie</title>
-<meta name="claude:search" content="The website of Fifty Dollar Cookie, a tongue-in-cheek luxury gift company selling one oversized, hand-decorated cookie per fifty-dollar box with a Certificate of Good Taste, Virtue and a Taste for Luxury. Visitors read about the cookie, compare its price to a designer handbag, see the certificate, and arrange gifting or bakery partnerships by email. Minimalist black-and-white luxury-house style with a large illustrated cookie and camel accents, like a boutique or product launch page.">
+<meta name="claude:search" content="The website of Fifty Dollar Cookie, a tongue-in-cheek luxury gift company selling one oversized, hand-decorated cookie per fifty-dollar box with a Certificate of Good Taste, Virtue and a Taste for Luxury. Visitors read about the cookie, compare its price to a designer handbag, see photos of the cookie being given, view the certificate, and arrange gifting or bakery partnerships by email. Minimalist black-and-white luxury-house style with a large illustrated cookie and camel accents, like a boutique or product launch page.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="One cookie. Fifty dollars. A Certificate of Good Taste, Virtue and a Taste for Luxury. A cookie reserved exclusively for the elite.">
 <meta property="og:title" content="Fifty Dollar Cookie">
@@ -96,6 +96,13 @@ a:focus-visible{outline:2px solid var(--cam);outline-offset:3px}
 .faq summary:focus-visible{outline:2px solid var(--cam);outline-offset:2px}
 .faq p{color:var(--soft);padding-bottom:12px}
 
+.gal{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;margin-top:clamp(36px,5vw,64px);align-items:stretch}
+@media(max-width:760px){.gal{grid-template-columns:minmax(0,1fr)}}
+.gal figure,.wide{margin:0}
+.gal img,.wide img{display:block;width:100%;height:100%;object-fit:cover;max-width:100%}
+.wide{margin-top:clamp(36px,5vw,64px)}
+.wide img{height:auto}
+.cap{font-size:13px;color:var(--soft);margin-top:12px}
 ul.clean{list-style:none;padding:0;margin:0 0 28px}
 ul.clean li{padding:14px 0;border-top:1px solid var(--line)}
 ul.clean li:last-child{border-bottom:1px solid var(--line)}
@@ -118,6 +125,7 @@ footer .mark{color:var(--ink);font-size:12px}
 </svg></a>
   <nav aria-label="Main">
    <a href="#perspective">Perspective</a>
+   <a href="#moments">Moments</a>
    <a href="#cookie">The cookie</a>
    <a href="#certificate">Certificate</a>
    <a href="#gifting">Gifting</a>
@@ -192,6 +200,18 @@ footer .mark{color:var(--ink);font-size:12px}
  </div>
 </section>
 
+<section class="band c" id="moments">
+ <div class="wrap">
+  <h2>Received with the appropriate gasp.</h2>
+  <p class="soft">Some gifts are opened. Ours are unveiled. Expect a hand to the heart, a moment of silence, and a sudden reappraisal of the sender.</p>
+  <div class="gal">
+   <figure><img src="images/couple.jpg" width="1400" height="1120" loading="lazy" alt="A man in a dark suit presents an open black gift box holding a large ivory and gold $50 cookie to a delighted woman at a candlelit dinner"></figure>
+   <figure><img src="images/surprise.jpg" width="1100" height="1233" loading="lazy" alt="A smiling woman on a cream sofa opens a black gift box containing a gold-decorated $50 cookie"></figure>
+  </div>
+  <p class="cap">Illustrative images.</p>
+ </div>
+</section>
+
 <section class="band" id="cookie">
  <div class="wrap">
   <div class="c">
@@ -203,6 +223,8 @@ footer .mark{color:var(--ink);font-size:12px}
    <div><div class="k">The box</div><h3>Black, sealed, understated</h3><p class="soft">It says nothing loudly, and everything about the sender's connections.</p></div>
    <div><div class="k">The certificate</div><h3>Made out by name</h3><p class="soft">Official confirmation of what the recipient has long suspected about themselves.</p></div>
   </div>
+  <figure class="wide"><img src="images/designs.jpg" width="1536" height="1024" loading="lazy" alt="Three $50 cookies on marble: Chocolate Lace with chocolate filigree, Raspberry with raspberries and gold, and Vanilla Dazzle with edible gold and pearls"></figure>
+  <p class="cap c">Choose the design, not the quantity. Illustrative designs; available designs may vary.</p>
  </div>
 </section>
 
