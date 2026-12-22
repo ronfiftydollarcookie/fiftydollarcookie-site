@@ -398,14 +398,11 @@ footer .mark{color:var(--ink);font-size:12px}
    msg.className='msg';
    const d=Object.fromEntries(new FormData(f));
    if(!d.name.trim()||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){msg.textContent='Please add your name and a valid email.';return}
-   btn.disabled=true;msg.textContent='Sending your request…';
-   try{
-    const r=await fetch('https://formsubmit.co/ajax/'+to,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
-     body:JSON.stringify({_subject:'Cookie order request: '+f.dataset.flavour,_cc:'hello@fiftydollarcookie.com',_template:'table',_captcha:'false',flavour:f.dataset.flavour,...d})});
-    if(!r.ok)throw 0;
-    f.reset();msg.className='msg ok';msg.textContent='Thank you. Your request is in. We will reply by email to confirm availability and send a secure payment link.';
-   }catch(x){msg.textContent='That did not go through. Please email hello@fiftydollarcookie.com with your order instead.'}
-   btn.disabled=false;
+   const body=JSON.stringify({_subject:'Cookie order request: '+f.dataset.flavour,_cc:'hello@fiftydollarcookie.com',_template:'table',_captcha:'false',flavour:f.dataset.flavour,...d});
+   f.reset();msg.className='msg ok';msg.textContent='Thank you. Your request is in. We will reply by email to confirm availability and send a secure payment link.';
+   fetch('https://formsubmit.co/ajax/'+to,{method:'POST',keepalive:true,headers:{'Content-Type':'application/json',Accept:'application/json'},body})
+    .then(r=>{if(!r.ok)throw 0})
+    .catch(()=>{msg.className='msg';msg.textContent='Sorry, that did not go through. Please email hello@fiftydollarcookie.com with your order instead.'});
   });
  }
 }
