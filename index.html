@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Fifty Dollar Cookie</title>
-<meta name="claude:search" content="The website of Fifty Dollar Cookie, a tongue-in-cheek luxury gift company selling one oversized, hand-decorated cookie per fifty-dollar box with a Certificate of Good Taste, Virtue and a Taste for Luxury. Visitors read about the cookie, compare its price to a designer handbag, see photos of the cookie being given, view the certificate, and arrange gifting or bakery partnerships by email. Minimalist black-and-white luxury-house style with lifestyle photography and camel accents, like a boutique or product launch page.">
+<meta name="claude:search" content="The website of Fifty Dollar Cookie, a tongue-in-cheek luxury gift company selling one oversized, hand-decorated cookie per fifty-dollar box with a Certificate of Good Taste, Virtue and a Taste for Luxury. Visitors choose one of three designs (Chocolate Lace, Raspberry, Vanilla Dazzle) and send an order request through a form, read about the cookie, compare its price to a designer handbag, see photos of the cookie being given, view the certificate, and arrange gifting or bakery partnerships by email. Minimalist black-and-white luxury-house style with lifestyle photography and camel accents, like a boutique or product launch page.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="One cookie. Fifty dollars. A Certificate of Good Taste, Virtue and a Taste for Luxury. A cookie reserved exclusively for the elite.">
 <meta property="og:title" content="Fifty Dollar Cookie">
@@ -57,7 +57,7 @@ nav a:hover{color:var(--ink)}
 .black .btn{border-color:#f3f1ee}.black .btn.fill{background:#f3f1ee;color:#0b0b0b}
 a:focus-visible{outline:2px solid var(--cam);outline-offset:3px}
 
-.hero{padding-top:clamp(56px,8vw,112px);padding-bottom:0}
+.hero{padding-top:clamp(56px,8vw,112px);padding-bottom:clamp(8px,2vw,24px)}
 .hero h1{margin-bottom:.25em}
 .hero .lead{font-size:clamp(18px,2vw,22px);color:var(--soft);margin-bottom:28px;max-width:46ch}
 .hero .price{font-size:15px;color:var(--soft);margin-top:18px}
@@ -104,6 +104,23 @@ a:focus-visible{outline:2px solid var(--cam);outline-offset:3px}
 .wide{margin-top:clamp(36px,5vw,64px)}
 .wide img{height:auto}
 .cap{font-size:13px;color:var(--soft);margin-top:12px}
+.lineup{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+@media(max-width:900px){.lineup{grid-template-columns:minmax(0,1fr);max-width:520px;margin:0 auto}}
+.prod{text-align:center;display:flex;flex-direction:column}
+.order-band{padding-top:clamp(16px,3vw,40px)}
+.cap.c{margin-inline:auto;text-align:center}
+.prod img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;margin:0 auto 18px;filter:drop-shadow(0 22px 22px rgb(0 0 0 / .18))}
+.prod h3{font-size:26px;font-weight:400;margin-bottom:.2em}
+.prod p{margin-inline:auto}
+.amt{font-size:20px;margin:.2em auto 18px}
+.order{display:grid;gap:6px;text-align:left;border-top:1px solid var(--line);padding-top:20px;margin-top:auto}
+.order label{font-size:13px;color:var(--soft);margin-top:6px}
+.order input,.order textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:0;padding:10px 12px;min-height:44px;width:100%}
+.order input:focus-visible,.order textarea:focus-visible,.order button:focus-visible{outline:2px solid var(--cam);outline-offset:1px}
+.order button{margin-top:14px;min-height:48px;border:0;background:var(--ink);color:var(--bg);font:inherit;font-size:15px;cursor:pointer}
+.order button:hover{opacity:.85}.order button:disabled{opacity:.5;cursor:default}
+.msg{font-size:14px;margin:6px 0 0;min-height:1em}
+.msg.ok{color:var(--cam)}
 ul.clean{list-style:none;padding:0;margin:0 0 28px}
 ul.clean li{padding:14px 0;border-top:1px solid var(--line)}
 ul.clean li:last-child{border-bottom:1px solid var(--line)}
@@ -125,6 +142,7 @@ footer .mark{color:var(--ink);font-size:12px}
 <text x="170" y="96" font-family="Jost,Futura,Helvetica,Arial,sans-serif" font-size="40" font-weight="400" textLength="790" lengthAdjust="spacing" fill="currentColor">FIFTY DOLLAR COOKIE</text>
 </svg></a>
   <nav aria-label="Main">
+   <a href="#order">Order</a>
    <a href="#perspective">Perspective</a>
    <a href="#moments">Moments</a>
    <a href="#cookie">The cookie</a>
@@ -143,11 +161,63 @@ footer .mark{color:var(--ink);font-size:12px}
   <h1>The $50 Cookie.</h1>
   <p class="lead">One extravagantly decorated cookie in a black gift box, with its own Certificate of Good Taste, Virtue and a Taste for Luxury. The most sensible luxury you will ever buy.</p>
   <div class="btns">
-   <a class="btn fill" href="mailto:hello@fiftydollarcookie.com?subject=I%20should%20like%20to%20reserve%20a%20cookie">Reserve yours · $50</a>
+   <a class="btn fill" href="#order">Choose your cookie · $50</a>
    <a class="btn" href="#gifting">Send as a gift</a>
   </div>
-  <p class="price">Baked and decorated by hand to order. Ordering opens soon.</p>
-  <figure class="heroimg"><img src="images/couple.jpg" width="1400" height="1120" alt="A man in a dark suit presents an open black gift box holding a large ivory and gold $50 cookie to a delighted woman at a candlelit dinner"></figure>
+  <p class="price">Three designs. Baked and decorated by hand, to order.</p>
+ </div>
+</section>
+
+<section class="band order-band" id="order">
+ <div class="wrap">
+  <div class="lineup">
+  <article class="prod">
+   <img src="images/chocolate.webp" width="640" height="490" alt="Chocolate Lace cookie: Rich chocolate filigree with luxurious gold detail.">
+   <h3>Chocolate Lace</h3>
+   <p class="soft">Rich chocolate filigree with luxurious gold detail.</p>
+   <p class="amt">$50</p>
+   <form class="order" data-flavour="Chocolate Lace" novalidate>
+    <label for="chocolate-name">Your name</label><input id="chocolate-name" name="name" autocomplete="name" required>
+    <label for="chocolate-email">Your email</label><input id="chocolate-email" name="email" type="email" autocomplete="email" required>
+    <label for="chocolate-to">Recipient's name, for the certificate</label><input id="chocolate-to" name="recipient">
+    <label for="chocolate-qty">Quantity</label><input id="chocolate-qty" name="quantity" type="number" min="1" max="500" value="1" inputmode="numeric">
+    <label for="chocolate-note">Delivery address, date and gift message</label><textarea id="chocolate-note" name="details" rows="3"></textarea>
+    <button type="submit">Request Chocolate Lace</button>
+    <p class="msg" role="status" aria-live="polite"></p>
+   </form>
+  </article>
+  <article class="prod">
+   <img src="images/raspberry.webp" width="640" height="490" alt="Raspberry cookie: Velvety icing, real raspberry, and a touch of gold.">
+   <h3>Raspberry</h3>
+   <p class="soft">Velvety icing, real raspberry, and a touch of gold.</p>
+   <p class="amt">$50</p>
+   <form class="order" data-flavour="Raspberry" novalidate>
+    <label for="raspberry-name">Your name</label><input id="raspberry-name" name="name" autocomplete="name" required>
+    <label for="raspberry-email">Your email</label><input id="raspberry-email" name="email" type="email" autocomplete="email" required>
+    <label for="raspberry-to">Recipient's name, for the certificate</label><input id="raspberry-to" name="recipient">
+    <label for="raspberry-qty">Quantity</label><input id="raspberry-qty" name="quantity" type="number" min="1" max="500" value="1" inputmode="numeric">
+    <label for="raspberry-note">Delivery address, date and gift message</label><textarea id="raspberry-note" name="details" rows="3"></textarea>
+    <button type="submit">Request Raspberry</button>
+    <p class="msg" role="status" aria-live="polite"></p>
+   </form>
+  </article>
+  <article class="prod">
+   <img src="images/vanilla.webp" width="640" height="490" alt="Vanilla Dazzle cookie: Classic vanilla with edible gold and pearls.">
+   <h3>Vanilla Dazzle</h3>
+   <p class="soft">Classic vanilla with edible gold and pearls.</p>
+   <p class="amt">$50</p>
+   <form class="order" data-flavour="Vanilla Dazzle" novalidate>
+    <label for="vanilla-name">Your name</label><input id="vanilla-name" name="name" autocomplete="name" required>
+    <label for="vanilla-email">Your email</label><input id="vanilla-email" name="email" type="email" autocomplete="email" required>
+    <label for="vanilla-to">Recipient's name, for the certificate</label><input id="vanilla-to" name="recipient">
+    <label for="vanilla-qty">Quantity</label><input id="vanilla-qty" name="quantity" type="number" min="1" max="500" value="1" inputmode="numeric">
+    <label for="vanilla-note">Delivery address, date and gift message</label><textarea id="vanilla-note" name="details" rows="3"></textarea>
+    <button type="submit">Request Vanilla Dazzle</button>
+    <p class="msg" role="status" aria-live="polite"></p>
+   </form>
+  </article>
+  </div>
+  <p class="cap c">No payment is taken now. We confirm availability by email, then send a secure payment link. Images are illustrative.</p>
  </div>
 </section>
 
@@ -164,14 +234,13 @@ footer .mark{color:var(--ink);font-size:12px}
  </div>
 </section>
 
-<section class="band" id="moments">
- <div class="wrap two">
-  <figure class="ph"><img src="images/surprise.jpg" width="1100" height="1233" loading="lazy" alt="A smiling woman on a cream sofa opens a black gift box containing a gold-decorated $50 cookie"></figure>
-  <div>
-   <h2>Received with the appropriate gasp.</h2>
-   <p class="soft">Some gifts are opened. Ours are unveiled. Expect a hand to the heart, a moment of silence, and a sudden reappraisal of the sender.</p>
-   <p class="soft">Flowers wilt. Chocolates are shared. The Cookie is photographed, admired, and only then, reluctantly, eaten.</p>
-   <a class="btn fill" href="mailto:hello@fiftydollarcookie.com?subject=I%20should%20like%20to%20send%20a%20cookie">Send one</a>
+<section class="band c" id="moments">
+ <div class="wrap">
+  <h2>Received with the appropriate gasp.</h2>
+  <p class="soft">Some gifts are opened. Ours are unveiled. Expect a hand to the heart, a moment of silence, and a sudden reappraisal of the sender. Flowers wilt. Chocolates are shared. The Cookie is photographed, admired, and only then, reluctantly, eaten.</p>
+  <div class="gal">
+   <figure><img src="images/couple.jpg" width="1400" height="1120" loading="lazy" alt="A man in a dark suit presents an open black gift box holding a large ivory and gold $50 cookie to a delighted woman at a candlelit dinner"></figure>
+   <figure><img src="images/surprise.jpg" width="1100" height="1233" loading="lazy" alt="A smiling woman on a cream sofa opens a black gift box containing a gold-decorated $50 cookie"></figure>
   </div>
  </div>
 </section>
@@ -187,8 +256,6 @@ footer .mark{color:var(--ink);font-size:12px}
    <div><div class="k">The box</div><h3>Black, sealed, understated</h3><p class="soft">It says nothing loudly, and everything about the sender's connections.</p></div>
    <div><div class="k">The certificate</div><h3>Made out by name</h3><p class="soft">Official confirmation of what the recipient has long suspected about themselves.</p></div>
   </div>
-  <figure class="wide"><img src="images/designs.jpg" width="1536" height="1024" loading="lazy" alt="Three $50 cookies on marble: Chocolate Lace with chocolate filigree, Raspberry with raspberries and gold, and Vanilla Dazzle with edible gold and pearls"></figure>
-  <p class="cap c">Choose the design, not the quantity. Images are illustrative; available designs may vary.</p>
  </div>
 </section>
 
@@ -314,5 +381,27 @@ footer .mark{color:var(--ink);font-size:12px}
   <span>© 2026 Fifty Dollar Cookie. A cookie reserved exclusively for the elite.</span>
  </div>
 </footer>
+<script>
+{
+ const to='ron@fiftydollarcookie.com';
+ for(const f of document.querySelectorAll('form.order')){
+  f.addEventListener('submit',async e=>{
+   e.preventDefault();
+   const msg=f.querySelector('.msg'),btn=f.querySelector('button');
+   msg.className='msg';
+   const d=Object.fromEntries(new FormData(f));
+   if(!d.name.trim()||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){msg.textContent='Please add your name and a valid email.';return}
+   btn.disabled=true;msg.textContent='Sending your request…';
+   try{
+    const r=await fetch('https://formsubmit.co/ajax/'+to,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+     body:JSON.stringify({_subject:'Cookie order request: '+f.dataset.flavour,_cc:'hello@fiftydollarcookie.com',_template:'table',_captcha:'false',flavour:f.dataset.flavour,...d})});
+    if(!r.ok)throw 0;
+    f.reset();msg.className='msg ok';msg.textContent='Thank you. Your request is in. We will reply by email to confirm availability and send a secure payment link.';
+   }catch(x){msg.textContent='That did not go through. Please email hello@fiftydollarcookie.com with your order instead.'}
+   btn.disabled=false;
+  });
+ }
+}
+</script>
 </body>
 </html>
