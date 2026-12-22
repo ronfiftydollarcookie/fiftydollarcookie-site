@@ -142,6 +142,8 @@ a:focus-visible{outline:2px solid var(--cam);outline-offset:3px}
 .order input:focus-visible,.order textarea:focus-visible,.order button:focus-visible{outline:2px solid var(--cam);outline-offset:1px}
 .order button{margin-top:14px;min-height:48px;border:0;background:var(--ink);color:var(--bg);font:inherit;font-size:15px;cursor:pointer}
 .order button:hover{opacity:.85}.order button:disabled{opacity:.5;cursor:default}
+.addr{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.7fr) minmax(0,1fr);gap:8px}.addr div{display:grid;gap:6px}
+.dk .order input[type=date]{color-scheme:dark}
 .msg{font-size:14px;margin:6px 0 0;min-height:1em}
 .msg.ok{color:var(--cam)}
 .cstage{display:grid;justify-items:center;padding:24px 0}.cstage .cap{margin-top:36px}
@@ -220,7 +222,10 @@ footer .mark{color:var(--ink);font-size:12px}
     <label for="chocolate-email">Your email</label><input id="chocolate-email" name="email" type="email" autocomplete="email" required>
     <label for="chocolate-to">Recipient's name, for the certificate</label><input id="chocolate-to" name="recipient">
     <label for="chocolate-qty">Quantity</label><input id="chocolate-qty" name="quantity" type="number" min="1" max="500" value="1" inputmode="numeric">
-    <label for="chocolate-note">Delivery address, date and gift message</label><textarea id="chocolate-note" name="details" rows="3"></textarea>
+    <label for="chocolate-street">Delivery street address</label><input id="chocolate-street" name="street" autocomplete="shipping street-address">
+    <div class="addr"><div><label for="chocolate-city">City</label><input id="chocolate-city" name="city" autocomplete="shipping address-level2"></div><div><label for="chocolate-state">State</label><input id="chocolate-state" name="state" autocomplete="shipping address-level1" maxlength="2" placeholder="NY"></div><div><label for="chocolate-zip">ZIP</label><input id="chocolate-zip" name="zip" autocomplete="shipping postal-code" inputmode="numeric" maxlength="10"></div></div>
+    <label for="chocolate-date">Deliver by</label><input id="chocolate-date" name="deliver_by" type="date">
+    <label for="chocolate-msg">Gift message</label><textarea id="chocolate-msg" name="gift_message" rows="2" maxlength="300"></textarea>
     <button type="submit">Request Chocolate Lace</button>
     <p class="msg" role="status" aria-live="polite"></p>
    </form></details>
@@ -236,7 +241,10 @@ footer .mark{color:var(--ink);font-size:12px}
     <label for="raspberry-email">Your email</label><input id="raspberry-email" name="email" type="email" autocomplete="email" required>
     <label for="raspberry-to">Recipient's name, for the certificate</label><input id="raspberry-to" name="recipient">
     <label for="raspberry-qty">Quantity</label><input id="raspberry-qty" name="quantity" type="number" min="1" max="500" value="1" inputmode="numeric">
-    <label for="raspberry-note">Delivery address, date and gift message</label><textarea id="raspberry-note" name="details" rows="3"></textarea>
+    <label for="raspberry-street">Delivery street address</label><input id="raspberry-street" name="street" autocomplete="shipping street-address">
+    <div class="addr"><div><label for="raspberry-city">City</label><input id="raspberry-city" name="city" autocomplete="shipping address-level2"></div><div><label for="raspberry-state">State</label><input id="raspberry-state" name="state" autocomplete="shipping address-level1" maxlength="2" placeholder="NY"></div><div><label for="raspberry-zip">ZIP</label><input id="raspberry-zip" name="zip" autocomplete="shipping postal-code" inputmode="numeric" maxlength="10"></div></div>
+    <label for="raspberry-date">Deliver by</label><input id="raspberry-date" name="deliver_by" type="date">
+    <label for="raspberry-msg">Gift message</label><textarea id="raspberry-msg" name="gift_message" rows="2" maxlength="300"></textarea>
     <button type="submit">Request Raspberry</button>
     <p class="msg" role="status" aria-live="polite"></p>
    </form></details>
@@ -252,7 +260,10 @@ footer .mark{color:var(--ink);font-size:12px}
     <label for="vanilla-email">Your email</label><input id="vanilla-email" name="email" type="email" autocomplete="email" required>
     <label for="vanilla-to">Recipient's name, for the certificate</label><input id="vanilla-to" name="recipient">
     <label for="vanilla-qty">Quantity</label><input id="vanilla-qty" name="quantity" type="number" min="1" max="500" value="1" inputmode="numeric">
-    <label for="vanilla-note">Delivery address, date and gift message</label><textarea id="vanilla-note" name="details" rows="3"></textarea>
+    <label for="vanilla-street">Delivery street address</label><input id="vanilla-street" name="street" autocomplete="shipping street-address">
+    <div class="addr"><div><label for="vanilla-city">City</label><input id="vanilla-city" name="city" autocomplete="shipping address-level2"></div><div><label for="vanilla-state">State</label><input id="vanilla-state" name="state" autocomplete="shipping address-level1" maxlength="2" placeholder="NY"></div><div><label for="vanilla-zip">ZIP</label><input id="vanilla-zip" name="zip" autocomplete="shipping postal-code" inputmode="numeric" maxlength="10"></div></div>
+    <label for="vanilla-date">Deliver by</label><input id="vanilla-date" name="deliver_by" type="date">
+    <label for="vanilla-msg">Gift message</label><textarea id="vanilla-msg" name="gift_message" rows="2" maxlength="300"></textarea>
     <button type="submit">Request Vanilla Dazzle</button>
     <p class="msg" role="status" aria-live="polite"></p>
    </form></details>
