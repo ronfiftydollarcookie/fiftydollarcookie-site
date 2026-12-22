@@ -110,7 +110,7 @@ a:focus-visible{outline:2px solid var(--cam);outline-offset:3px}
 .lineup{display:flex;gap:clamp(16px,3vw,40px);overflow-x:auto;scroll-snap-type:x mandatory;padding:8px max(9vw,8px) 16px;scrollbar-width:none;align-items:flex-start}
 .lineup::-webkit-scrollbar{display:none}
 .lineup:focus-visible{outline:2px solid #c89a68;outline-offset:4px}
-.prod{flex:0 0 min(460px,80%);scroll-snap-align:center}
+.prod{flex:0 0 min(460px,80%);scroll-snap-align:start}
 .nav2{display:flex;justify-content:center;gap:12px;margin-top:8px}
 .nav2 button{width:48px;height:48px;border-radius:50%;border:1px solid #5a5650;background:transparent;color:#f3f1ee;font-size:20px;cursor:pointer}
 .nav2 button:hover{background:#ffffff14}.nav2 button:focus-visible{outline:2px solid #c89a68;outline-offset:2px}
@@ -417,7 +417,7 @@ footer .mark{color:var(--ink);font-size:12px}
  document.getElementById('prev').addEventListener('click',()=>step(-1));
  document.getElementById('next').addEventListener('click',()=>step(1));
  L.addEventListener('keydown',e=>{if(e.target!==L)return;if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
- const mid=L.querySelectorAll('.prod')[1];if(mid)requestAnimationFrame(()=>{L.scrollLeft=mid.offsetLeft-(L.clientWidth-mid.offsetWidth)/2});
+ const start=()=>{L.scrollLeft=0};start();addEventListener('load',start);
 }
 </script>
 </body>
