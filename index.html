@@ -402,6 +402,10 @@ footer .mark{color:var(--ink);font-size:12px}
 <script>
 {
  const to='ron@fiftydollarcookie.com';
+ // Which ad brought this visitor (from ?utm_content= in the ad's link), kept for this visit only.
+ let source=new URLSearchParams(location.search).get('utm_content');
+ try{if(source)sessionStorage.setItem('fdc-source',source);else source=sessionStorage.getItem('fdc-source')}catch(e){}
+ source=(source||'direct').replace(/[^\w-]/g,'').slice(0,40)||'direct';
  for(const f of document.querySelectorAll('form.order')){
   f.addEventListener('submit',async e=>{
    e.preventDefault();
@@ -409,7 +413,7 @@ footer .mark{color:var(--ink);font-size:12px}
    msg.className='msg';
    const d=Object.fromEntries(new FormData(f));
    if(!d.name.trim()||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){msg.textContent='Please add your name and a valid email.';return}
-   const body=JSON.stringify({_subject:'Cookie order request: '+f.dataset.flavour,_cc:'hello@fiftydollarcookie.com',_template:'table',_captcha:'false',flavour:f.dataset.flavour,...d});
+   const body=JSON.stringify({_subject:'Cookie order request: '+f.dataset.flavour,_cc:'hello@fiftydollarcookie.com',_template:'table',_captcha:'false',flavour:f.dataset.flavour,...d,source});
    f.reset();msg.className='msg ok';msg.textContent='Thank you. Your request is in. We will reply by email to confirm availability and send a secure payment link.';
    fetch('https://formsubmit.co/ajax/'+to,{method:'POST',keepalive:true,headers:{'Content-Type':'application/json',Accept:'application/json'},body})
     .then(r=>{if(!r.ok)throw 0})
